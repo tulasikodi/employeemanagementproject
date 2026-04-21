@@ -1,1 +1,8 @@
+<<<<<<< HEAD
 101, Bhat, Project Manager
+=======
+ID, Name, Role
+101, Ravi, Manager
+102, Sita, Developer
+103, Arjun, Tester
+>>>>>>> 043951f8397e25f2b2fb191a282efa59dd27fd90
